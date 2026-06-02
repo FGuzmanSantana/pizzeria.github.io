@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzería Bella Napoli</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Bella Napoli</h1>
+
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h2>Las mejores pizzas artesanales</h2>
+        <p>Ingredientes frescos y sabor auténtico italiano.</p>
+        <button id="pedidoBtn">Haz tu pedido</button>
+    </section>
+
+    <section id="menu">
+        <h2>Nuestro Menú</h2>
+
+        <div class="contenedor-pizzas">
+
+            <div class="pizza">
+                <h3>Margarita</h3>
+                <p>Tomate, mozzarella y albahaca.</p>
+                <span>8,99€</span>
+            </div>
+
+            <div class="pizza">
+                <h3>Barbacoa</h3>
+                <p>Carne, bacon y salsa BBQ.</p>
+                <span>11,99€</span>
+            </div>
+
+            <div class="pizza">
+                <h3>Cuatro Quesos</h3>
+                <p>Mozzarella, cheddar, parmesano y gorgonzola.</p>
+                <span>10,99€</span>
+            </div>
+
+            <div class="pizza">
+                <h3>Pepperoni</h3>
+                <p>Pepperoni americano y queso fundido.</p>
+                <span>12,99€</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="nosotros">
+        <h2>Sobre Nosotros</h2>
+
+        <p>
+            Desde 1998 elaboramos pizzas artesanales siguiendo
+            recetas tradicionales italianas.
+        </p>
+    </section>
+
+    <section id="contacto">
+
+        <h2>Contacto</h2>
+
+        <form id="contactForm">
+
+            <input type="text"
+                   id="nombre"
+                   placeholder="Tu nombre"
+                   required>
+
+            <input type="email"
+                   id="email"
+                   placeholder="Tu email"
+                   required>
+
+            <textarea
+                id="mensaje"
+                placeholder="Escribe tu mensaje"
+                required></textarea>
+
+            <button type="submit">
+                Enviar
+            </button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Bella Napoli - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
